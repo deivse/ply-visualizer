@@ -5,6 +5,11 @@ GitHub release (`desktop-v<version>`), so keep the `## <version>` headings.
 
 ## Unreleased
 
+- **Fixed:** gaussian splats shown next to a point cloud with a flat colour
+  looked washed out, with wrong edge falloff. The flat colour turns on Eye Dome
+  Lighting, whose linear buffer encoded the splats' sRGB colour a second time;
+  splats are now drawn onto the screen after the EDL pass, still hidden behind
+  closer points.
 - **Fixed:** reopening a subsampled session from File ▸ Open Recent asked to
   subsample again. The memory check now counts each file at the share it is
   reopened with; subsampling chosen anew still replaces those shares.
