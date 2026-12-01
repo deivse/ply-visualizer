@@ -3,16 +3,8 @@
 Changes to the desktop app. Each version's section becomes the notes of its
 GitHub release (`desktop-v<version>`), so keep the `## <version>` headings.
 
-## Unreleased
+## 0.1.8
 
-- **Fixed:** gaussian splats shown next to a point cloud with a flat colour
-  looked washed out, with wrong edge falloff. The flat colour turns on Eye Dome
-  Lighting, whose linear buffer encoded the splats' sRGB colour a second time;
-  splats are now drawn onto the screen after the EDL pass, still hidden behind
-  closer points.
-- **Fixed:** reopening a subsampled session from File ▸ Open Recent asked to
-  subsample again. The memory check now counts each file at the share it is
-  reopened with; subsampling chosen anew still replaces those shares.
 - **Trackball + Fly:** a new control scheme. It is the legacy trackball while
   still; hold W/A/S/D to fly (Q/E down/up, Shift faster) and drag while moving
   to aim FPS-style from where the camera stands. Aiming keeps the camera's
@@ -29,6 +21,14 @@ GitHub release (`desktop-v<version>`), so keep the `## <version>` headings.
 - **Size and color stay in view:** the All/Selection size and color controls
   sit below the file list instead of at its end. The list scrolls on its own
   inside the Files panel, so they are reachable however many files are open.
+- **Fixed:** gaussian splats shown next to a point cloud with a flat colour
+  looked washed out, with wrong edge falloff. The flat colour turns on Eye Dome
+  Lighting, whose linear buffer encoded the splats' sRGB colour a second time;
+  splats are now drawn onto the screen after the EDL pass, still hidden behind
+  closer points.
+- **Fixed:** reopening a subsampled session from File ▸ Open Recent asked to
+  subsample again. The memory check now counts each file at the share it is
+  reopened with; subsampling chosen anew still replaces those shares.
 
 ## 0.1.7
 
